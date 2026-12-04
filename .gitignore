@@ -1,0 +1,10 @@
+# Secrets
+.env
+**/.env
+
+# Python / Airflow runtime files
+__pycache__/
+*.pyc
+logs/
+.venv/
+venv/
